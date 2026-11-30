@@ -262,7 +262,6 @@ html:has(.mo-home, .mo-week, .mo-menu, .mo-work, .mo-noti, .mo-login) { font-siz
 /* 하단 탭: 세스코몰 방식 — 아주 가는 선(28 크기 · 1.15) · 진회색 / 선택은 채움 아이콘 + 프라이머리 파랑 */
 .mo-bottom .ui-bnav { --ui-bn-h:64px; }
 .mo-bottom .ui-bnav__tab { gap:var(--cs-space-50); color:var(--cs-grey-700); font-size:var(--cs-type-input-helper-size); font-weight:400; }
-.mo-bottom .ui-bnav__tab .cs-icon { width:28px; height:28px; --cs-icon-stroke-medium:1.15; stroke-linecap:butt; stroke-linejoin:miter; }
 .mo-bottom .ui-bnav__tab.is-active { color:var(--cs-fill-brand); font-weight:600; }
 
 /* 글자 또렷하게: 자간 살짝 좁게 · 보조 글자 한 단계 진하게 · px 고정 부품 글자 1px 키움 */

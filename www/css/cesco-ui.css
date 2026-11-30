@@ -3106,7 +3106,7 @@ button.ui-avatar { padding:0; border:0; cursor:pointer; }
 .ui-bnav--ios { --ui-bn-h:49px; } .ui-bnav--android { --ui-bn-h:64px; }
 .ui-bnav--chrome { background:color-mix(in srgb, var(--cs-surface-screen) 72%, transparent); backdrop-filter:blur(16px) saturate(1.4); }
 .ui-bnav__tab { position:relative; flex:1 1 0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:4px; color:var(--cs-grey-500); font-size:var(--cs-type-nav-bottom-size, 13px); font-weight:400; text-decoration:none; }
-.ui-bnav__tab .cs-icon { color:var(--cs-icon-inactive); }
+.ui-bnav__tab .cs-icon { color:var(--cs-icon-inactive); --cs-icon-stroke-medium:1.6; }   /* 2026-11-19 선 아이콘 = 면 아이콘과 같은 실루엣, 선 1.6으로 면과 무게 맞춤 */
 .ui-bnav__tab.is-active .cs-icon { color:var(--cs-fill-brand); }
 .ui-bnav__tab .cs-icon { width:24px; height:24px; }
 .ui-bnav__tab .ui-avatar { --ui-av:24px; }

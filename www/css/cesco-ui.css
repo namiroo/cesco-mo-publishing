@@ -3224,7 +3224,7 @@ button.ui-avatar { padding:0; border:0; cursor:pointer; }
 .ui-tabs--px { padding:0 20px; }
 .ui-tabs--fill { gap:0; } .ui-tabs--fill .ui-tab { flex:1 1 0; }
 .ui-tabs--nodivider { box-shadow:none; }
-.ui-tab { position:relative; flex:0 0 auto; display:flex; align-items:center; justify-content:center; padding:0 2px; color:var(--cs-text-disabled); background:none; border:0; font:inherit; font-size:var(--ui-tab-fs, 16px); font-weight:600; white-space:nowrap; cursor:pointer; }
+.ui-tab { position:relative; flex:0 0 auto; display:flex; align-items:center; justify-content:center; padding:0 2px; color:var(--cs-text-tertiary); background:none; border:0; font:inherit; font-size:var(--ui-tab-fs, 16px); font-weight:600; white-space:nowrap; cursor:pointer; }
 .ui-tab.is-active { color:var(--cs-text-primary); font-weight:700; }
 .ui-tab.is-active::after { content:""; position:absolute; left:0; right:0; bottom:0; height:2px; background:var(--cs-text-primary); }
 .ui-tab.is-hover { background:var(--ui-overlay-hover); } .ui-tab.is-pressed { background:var(--ui-overlay-pressed); }
